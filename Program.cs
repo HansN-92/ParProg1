@@ -15,6 +15,9 @@
             hans.hobby();
             hans.utførHobby();
             hans.gethobby();
+            var person = new Person("John", 30, "reading");
+            person.Introduce();
+            Console.ReadKey();
         }
     }
     class Andreas
@@ -31,7 +34,7 @@
 
         public void hobby()
         {
-            Console.WriteLine($"Jeg liker {string.Join(", ", Hobbyer)}");
+            Console.WriteLine($"Jeg liker {string.Join(", ", Hobbyer2)}");
         }
 
         public void utførHobby()
@@ -48,6 +51,7 @@
             string randomString = list[index];
             Console.WriteLine(randomString);
         }
+    }
 
     class Hans
     {
